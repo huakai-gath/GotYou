@@ -1,0 +1,19 @@
+# 构建产物
+build/
+*.apk
+*.aab
+
+# 签名密钥与密码（绝不入库）
+*.keystore
+*.jks
+signing.env
+local.properties
+
+# 个人笔记
+MCP额度升级方案.md
+
+# IDE / 系统
+.idea/
+*.iml
+.DS_Store
+Thumbs.db

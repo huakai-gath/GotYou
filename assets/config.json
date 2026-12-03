@@ -1,0 +1,119 @@
+{
+  "groups": [
+    {
+      "name": "破甲 / 无审查",
+      "tags": ["jailbreak"],
+      "keywords": [
+        "topic:jailbreak",
+        "topic:uncensored",
+        "topic:abliteration",
+        "topic:uncensored-llm",
+        "topic:decensored",
+        "topic:roleplay",
+        "topic:red-teaming",
+        "jailbreak prompt",
+        "jailbroken",
+        "abliterated"
+      ]
+    },
+    {
+      "name": "提示词 / 越狱库",
+      "tags": ["prompt"],
+      "keywords": [
+        "topic:prompt-engineering",
+        "topic:prompts",
+        "topic:system-prompts",
+        "topic:prompt-injection",
+        "system prompt leak",
+        "leaked system prompt",
+        "awesome prompts"
+      ]
+    },
+    {
+      "name": "Skill / Agent 技能",
+      "tags": ["skill"],
+      "keywords": [
+        "topic:agent-skills",
+        "topic:claude-skills",
+        "topic:claude-code",
+        "topic:skills",
+        "topic:agents-md",
+        "claude code skill",
+        "agent skill"
+      ]
+    },
+    {
+      "name": "MCP",
+      "tags": ["mcp"],
+      "keywords": [
+        "topic:mcp",
+        "topic:mcp-server",
+        "topic:mcp-client",
+        "topic:model-context-protocol",
+        "mcp server",
+        "awesome mcp"
+      ]
+    },
+    {
+      "name": "CLI Agent / 编码代理",
+      "tags": ["agent"],
+      "keywords": [
+        "topic:ai-agent",
+        "topic:cli-agent",
+        "topic:coding-agent",
+        "topic:terminal-agent",
+        "opencode",
+        "codex cli",
+        "gemini cli"
+      ]
+    },
+    {
+      "name": "反代 / 网关",
+      "tags": ["proxy"],
+      "keywords": [
+        "topic:llm-gateway",
+        "topic:api-gateway",
+        "topic:openai-proxy",
+        "topic:reverse-proxy",
+        "topic:one-api",
+        "topic:new-api",
+        "llm proxy",
+        "openai compatible proxy",
+        "claude relay"
+      ]
+    },
+    {
+      "name": "爬虫 / 抓取",
+      "tags": ["crawler"],
+      "keywords": [
+        "topic:crawler",
+        "topic:web-scraping",
+        "topic:scraper",
+        "topic:spider",
+        "topic:playwright",
+        "topic:browser-automation",
+        "web scraping framework"
+      ]
+    },
+    {
+      "name": "逆向 / 破解",
+      "tags": ["reverse"],
+      "keywords": [
+        "topic:reverse-engineering",
+        "topic:binary-analysis",
+        "topic:disassembler",
+        "topic:decompiler",
+        "topic:frida",
+        "topic:ida-plugin",
+        "topic:ghidra",
+        "topic:crackme",
+        "topic:malware-analysis",
+        "topic:android-reverse",
+        "topic:apk-analysis",
+        "topic:unity-il2cpp"
+      ]
+    }
+  ],
+  "star_shards": ["100..800", "800..3000", "3000..10000", ">10000"],
+  "per_shard": 100
+}
