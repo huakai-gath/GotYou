@@ -10,6 +10,9 @@ build/
 signing.env
 local.properties
 
+# 本机发布脚本（含本机路径，不提交）
+release.sh
+
 # 个人笔记
 MCP额度升级方案.md
 
